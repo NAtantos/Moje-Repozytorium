@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "BrVfcS1ulf8=",
+  "dgSpecHash": "GIlWrg0flnc=",
   "success": true,
-  "projectFilePath": "D:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\14_Powtorzenie\\source_code\\rozgrzewka-git\\rozgrzewka-git.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Nowy użytkownik\\Desktop\\MojPierwszyProjekt\\moje projekty\\github\\super-repo\\rozgrzewka-git.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Nowy użytkownik\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.21\\microsoft.netcore.app.ref.8.0.21.nupkg.sha512",
+    "C:\\Users\\Nowy użytkownik\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.21\\microsoft.windowsdesktop.app.ref.8.0.21.nupkg.sha512",
+    "C:\\Users\\Nowy użytkownik\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.21\\microsoft.aspnetcore.app.ref.8.0.21.nupkg.sha512",
+    "C:\\Users\\Nowy użytkownik\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.21\\microsoft.netcore.app.host.win-x64.8.0.21.nupkg.sha512"
+  ],
   "logs": []
 }

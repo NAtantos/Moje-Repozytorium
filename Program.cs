@@ -15,13 +15,19 @@ class Program
         // ||Nadaj im wartości i wyświetl w konsoli za pomocą Console.WriteLine();||
         // ||                                                                     ||
         // #########################################################################
+        
+        string imie = "Elon";
+        int wiek = 54;
+        float wzrost = 188;
+        double stan_konta = 2480730000;
+        char litera = 'E';
 
 
-
-        Console.WriteLine($"Imię: ");
-        Console.WriteLine($"Wiek: ");
-        Console.WriteLine($"Wzrost: ");
-        Console.WriteLine($"Stan konta: ");
-        Console.WriteLine($"Pierwsza litera imienia: ");
+        Console.WriteLine($"Imię: {imie} ");
+        Console.WriteLine($"Wiek: {wiek} lat");
+        Console.WriteLine($"Wzrost: {wzrost} cm");
+        Console.WriteLine($"Stan konta: {stan_konta}zł");
+        Console.WriteLine($"Pierwsza litera imienia: {litera}");
+        
     }
 }
