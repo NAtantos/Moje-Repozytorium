@@ -1,0 +1,14 @@
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\bin\Debug\net10.0\potegowanie.exe
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\bin\Debug\net10.0\potegowanie.deps.json
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\bin\Debug\net10.0\potegowanie.runtimeconfig.json
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\bin\Debug\net10.0\potegowanie.dll
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\bin\Debug\net10.0\potegowanie.pdb
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\obj\Debug\net10.0\potegowanie.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\obj\Debug\net10.0\potegowanie.AssemblyInfoInputs.cache
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\obj\Debug\net10.0\potegowanie.AssemblyInfo.cs
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\obj\Debug\net10.0\potegowanie.csproj.CoreCompileInputs.cache
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\obj\Debug\net10.0\potegowanie.dll
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\obj\Debug\net10.0\refint\potegowanie.dll
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\obj\Debug\net10.0\potegowanie.pdb
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\obj\Debug\net10.0\potegowanie.genruntimeconfig.cache
+C:\Users\Nowy użytkownik\Desktop\MojPierwszyProjekt\moje projekty\potegowanie\obj\Debug\net10.0\ref\potegowanie.dll
